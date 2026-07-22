@@ -1,0 +1,196 @@
+{
+  "cross_source": {
+    "labeled_true_pairs": 8,
+    "labeled_false_pairs": 5,
+    "true_positives": [
+      [
+        "CRM-1001",
+        "CAL-A1"
+      ],
+      [
+        "CRM-1002",
+        "CAL-A2"
+      ],
+      [
+        "CRM-1006",
+        "CAL-A7"
+      ],
+      [
+        "CRM-1008",
+        "CAL-A9"
+      ],
+      [
+        "CRM-1011",
+        "CAL-A12"
+      ],
+      [
+        "CRM-1014",
+        "CAL-A15"
+      ],
+      [
+        "CRM-1016",
+        "CAL-A17"
+      ],
+      [
+        "CRM-1017",
+        "CAL-A20"
+      ]
+    ],
+    "false_negatives": [],
+    "false_positives_vs_labels": [],
+    "correct_rejections": [
+      [
+        "CRM-1001",
+        "CAL-A8"
+      ],
+      [
+        "CRM-1004",
+        "CAL-A21"
+      ],
+      [
+        "CRM-1006",
+        "CAL-A3"
+      ],
+      [
+        "CRM-1008",
+        "CAL-A16"
+      ],
+      [
+        "CRM-1009",
+        "CAL-A19"
+      ]
+    ],
+    "precision_on_labeled_subset": 1.0,
+    "recall_on_labeled_subset": 1.0,
+    "f1_on_labeled_subset": 1.0,
+    "unlabeled_predictions_for_review": [
+      {
+        "crm_id": "CRM-1004",
+        "calendar_id": "CAL-A4",
+        "score": 0.936,
+        "reasons": [
+          "date=1.00",
+          "time=1.00",
+          "name=1.00",
+          "company=0.90",
+          "owner=1.00",
+          "location=1.00"
+        ]
+      },
+      {
+        "crm_id": "CRM-1018",
+        "calendar_id": "CAL-A21",
+        "score": 0.9329,
+        "reasons": [
+          "date=1.00",
+          "time=1.00",
+          "name=1.00",
+          "company=0.90",
+          "owner=1.00"
+        ]
+      },
+      {
+        "crm_id": "CRM-1012",
+        "calendar_id": "CAL-A13",
+        "score": 0.9279,
+        "reasons": [
+          "date=1.00",
+          "time=1.00",
+          "name=1.00",
+          "company=0.90",
+          "owner=1.00",
+          "location=1.00"
+        ]
+      },
+      {
+        "crm_id": "CRM-1015",
+        "calendar_id": "CAL-A16",
+        "score": 0.9234,
+        "reasons": [
+          "date=1.00",
+          "time=1.00",
+          "name=1.00",
+          "company=0.90",
+          "owner=1.00",
+          "location=1.00"
+        ]
+      },
+      {
+        "crm_id": "CRM-1007",
+        "calendar_id": "CAL-A8",
+        "score": 0.9156,
+        "reasons": [
+          "date=1.00",
+          "name=1.00",
+          "company=0.90",
+          "owner=1.00"
+        ]
+      },
+      {
+        "crm_id": "CRM-1005",
+        "calendar_id": "CAL-A6",
+        "score": 0.8776,
+        "reasons": [
+          "date=1.00",
+          "time=0.75",
+          "name=1.00",
+          "company=0.90",
+          "owner=1.00",
+          "location=1.00"
+        ]
+      },
+      {
+        "crm_id": "CRM-1019",
+        "calendar_id": "CAL-A22",
+        "score": 0.8733,
+        "reasons": [
+          "date=1.00",
+          "time=1.00",
+          "owner=1.00",
+          "location=1.00"
+        ]
+      },
+      {
+        "crm_id": "CRM-1009",
+        "calendar_id": "CAL-A10",
+        "score": 0.8288,
+        "reasons": [
+          "date=1.00",
+          "time=1.00",
+          "owner=1.00",
+          "location=1.00"
+        ]
+      },
+      {
+        "crm_id": "CRM-1013",
+        "calendar_id": "CAL-A14",
+        "score": 0.8,
+        "reasons": [
+          "date=1.00",
+          "time=1.00",
+          "owner=1.00",
+          "location=1.00"
+        ]
+      }
+    ]
+  },
+  "dedup": {
+    "cases": [
+      {
+        "pair": [
+          "CAL-A5",
+          "CAL-A6"
+        ],
+        "labeled_duplicate": true,
+        "predicted_duplicate": true,
+        "correct": true
+      }
+    ],
+    "groups_found": [
+      [
+        "CAL-A5",
+        "CAL-A6"
+      ]
+    ]
+  }
+}

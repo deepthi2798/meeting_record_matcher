@@ -1,0 +1,369 @@
+[
+  {
+    "crm_id": "CRM-1001",
+    "calendar_id": "CAL-A1",
+    "score": 0.9361,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.5108695652173914,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1002",
+    "calendar_id": "CAL-A2",
+    "score": 0.9064,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.35443037974683544,
+      "owner": 1.0,
+      "location": 0.3
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1004",
+    "calendar_id": "CAL-A4",
+    "score": 0.936,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.5095541401273885,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1005",
+    "calendar_id": "CAL-A6",
+    "score": 0.8776,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 0.75,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.425531914893617,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=0.75",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1006",
+    "calendar_id": "CAL-A7",
+    "score": 0.8282,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "subject": 0.42748091603053434,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1007",
+    "calendar_id": "CAL-A8",
+    "score": 0.9156,
+    "feature_scores": {
+      "date": 1.0,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.5747126436781609,
+      "owner": 1.0,
+      "location": 0.5
+    },
+    "reasons": [
+      "date=1.00",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1008",
+    "calendar_id": "CAL-A9",
+    "score": 0.9318,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.46835443037974683,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1009",
+    "calendar_id": "CAL-A10",
+    "score": 0.8288,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "subject": 0.4294478527607362,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1011",
+    "calendar_id": "CAL-A12",
+    "score": 0.9316,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.46601941747572817,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1012",
+    "calendar_id": "CAL-A13",
+    "score": 0.9279,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.42857142857142855,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1013",
+    "calendar_id": "CAL-A14",
+    "score": 0.8,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "subject": 0.3333333333333333,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1014",
+    "calendar_id": "CAL-A15",
+    "score": 0.9155,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 1.0,
+      "company": 0.8571428571428571,
+      "subject": 0.4696969696969697,
+      "owner": 1.0,
+      "location": 0.5
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "name=1.00",
+      "company=0.86",
+      "owner=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1015",
+    "calendar_id": "CAL-A16",
+    "score": 0.9234,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.3835616438356164,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1016",
+    "calendar_id": "CAL-A17",
+    "score": 0.7827,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 0.35,
+      "name": 1.0,
+      "company": 0.7777777777777778,
+      "subject": 0.46078431372549017,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "name=1.00",
+      "company=0.78",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1017",
+    "calendar_id": "CAL-A20",
+    "score": 0.7509,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 0.0,
+      "company": 0.9,
+      "subject": 0.659217877094972,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "company=0.90",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1018",
+    "calendar_id": "CAL-A21",
+    "score": 0.9329,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "name": 1.0,
+      "company": 0.9,
+      "subject": 0.5789473684210527,
+      "owner": 1.0,
+      "location": 0.5
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "name=1.00",
+      "company=0.90",
+      "owner=1.00"
+    ],
+    "confidence": "high"
+  },
+  {
+    "crm_id": "CRM-1019",
+    "calendar_id": "CAL-A22",
+    "score": 0.8733,
+    "feature_scores": {
+      "date": 1.0,
+      "time": 1.0,
+      "subject": 0.5777777777777777,
+      "owner": 1.0,
+      "location": 1.0
+    },
+    "reasons": [
+      "date=1.00",
+      "time=1.00",
+      "owner=1.00",
+      "location=1.00"
+    ],
+    "confidence": "high"
+  }
+]
